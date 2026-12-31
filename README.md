@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Abdoulie Bah 👋
 
-<!--
-**bah-ablie/bah-ablie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate of the **University of The Gambia (UTG)**, building secure, role-based backend and full-stack systems that solve real problems.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** JavaScript, TypeScript, Python, Java
+**Web:** Node.js, Express, React, MongoDB (MERN stack)
+**Tools and hosting:** Git and GitHub, MongoDB Atlas, Render, Vercel
+
+## Projects
+
+**ZeroGap: cash tracking and shortage detection** (private repository)
+A system for a small bureau de change in The Gambia. It records every cash movement (money transfers, currency exchange, mobile-money wallets), uses blind end-of-shift counts to detect gaps, and has owner, admin and worker roles. Node.js, Express, React and MongoDB, installable as a phone app. Live in January 2027. A walkthrough is available on request.
+
+**[QR Code-Based Student Attendance System (V2)](https://github.com/bah-ablie/utg-attendance-v2-backend)** (my final-year project)
+Backend with JWT authentication, role-based access control, TOTP QR codes and IP tracking. The [frontend](https://github.com/bah-ablie/utg-attendance-v2-frontend) is built with React, with charts, dark and light mode and Excel export.
+
+**[MEAN Stack Library System](https://github.com/bah-ablie/MEAN-Stack-Library-System)**
+A library management system built with the MEAN stack.
+
+## Currently
+
+- Learning backend development in depth through Boot.dev
+- Preparing for postgraduate study
+
+## Get in touch
+
+- GitHub: [@bah-ablie](https://github.com/bah-ablie)
+- Email: [bahablie03@gmail.com](mailto:bahablie03@gmail.com)
