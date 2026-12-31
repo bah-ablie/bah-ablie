@@ -20,10 +20,6 @@ A system for a small bureau de change in The Gambia. It records every cash movem
 
 Backend with JWT authentication, role-based access control, TOTP QR codes and IP tracking. The [frontend](https://github.com/bah-ablie/utg-attendance-v2-frontend) is built with React, with charts, dark and light mode and Excel export.
 
-### [MEAN Stack Library System](https://github.com/bah-ablie/MEAN-Stack-Library-System)
-
-A library management system built with the MEAN stack.
-
 ## Currently
 
 - Learning backend development in depth through Boot.dev
